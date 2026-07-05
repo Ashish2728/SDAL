@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matrix Analysis Calculator</title>
+
+    <link rel="stylesheet" href="matrixAL.css">
+
+   
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <div class="nav">
+
+        <img id="logo" src="logo.png" alt="Logo">
+
+        <div class="menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="#">About Us</a>
+
+            <a href="#">Contact</a>
+
+            <a href="#">Help</a>
+
+        </div>
+
+        <input type="text" class="search" placeholder="Search...">
+
+        <div class="social">
+
+            <img src="fb1.svg" style="height:28px;" width="40">
+
+            <img src="ig.svg" style="height:28px;" width="40">
+
+            <img src="li.svg" style="height:24px;" width="40">
+
+        </div>
+
+        <button class="log">
+
+            Login
+
+        </button>
+
+    </div>
+
+    <!-- ================= HEADING ================= -->
+
+    <div class="head">
+
+        <h1>
+
+            Matrix Analysis Calculator
+
+        </h1>
+
+    </div>
+
+    <!-- ================= MAIN ================= -->
+
+    <div class="main-content">
+
+        <!-- ================= LEFT CARD ================= -->
+
+        <div class="data">
+
+            <h2>
+
+                Matrix Analysis Calculator
+
+            </h2>
+
+            <p>
+
+                The Matrix Analysis Calculator performs multiple matrix
+                operations using a single input. Enter a square matrix
+                to calculate its determinant, inverse, adjoint,
+                transpose, trace, rank and matrix type instantly.
+
+            </p>
+
+            <h3>
+
+                Features
+
+            </h3>
+
+            <ul>
+
+                <li>📐 Determinant Calculation</li>
+
+                <li>🔄 Matrix Inverse</li>
+
+                <li>🧩 Adjoint Matrix</li>
+
+                <li>🔁 Matrix Transpose</li>
+
+                <li>📊 Matrix Rank</li>
+
+                <li>📈 Matrix Trace</li>
+
+                <li>✅ Matrix Type Detection</li>
+
+                <li>⚡ Instant Matrix Analysis</li>
+
+                <li>📱 Responsive Design</li>
+
+            </ul>
+
+        </div>
+
+        <!-- ================= CALCULATOR ================= -->
+
+        <div class="Mcalculator">
+
+            <h2>
+
+                Matrix Input
+
+            </h2>
+
+            <div class="orderBox">
+
+                <label>
+
+                    Select Order
+
+                </label>
+
+                <select id="order">
+
+                    <option value="1">1 × 1</option>
+                    <option value="2" selected>2 × 2</option>
+                    <option value="3">3 × 3</option>
+                    <option value="4">4 × 4</option>
+                    <option value="5">5 × 5</option>
+                    <option value="6">6 × 6</option>
+                    <option value="7">7 × 7</option>
+                    <option value="8">8 × 8</option>
+                    <option value="9">9 × 9</option>
+                    <option value="10">10 × 10</option>
+
+                </select>
+
+
+            </div>
+
+            <div id="matrixInput" class="matrix-grid">
+
+            </div>
+
+            <button id="calculate" class="calculate">
+
+                Analyze Matrix
+
+            </button><!-- ================= RESULTS ================= -->
+
+            <div class="results">
+
+                <!-- Determinant -->
+
+                <div class="result-card">
+
+                    <h3>📐 Determinant</h3>
+
+                    <div id="determinant" class="value">
+
+                        --
+
+                    </div>
+
+                </div>
+
+                <!-- Matrix Type -->
+
+                <div class="result-card">
+
+                    <h3>✅ Matrix Type</h3>
+
+                    <div id="matrixType" class="value">
+
+                        --
+
+                    </div>
+
+                </div>
+
+                <!-- Rank -->
+
+                <div class="result-card">
+
+                    <h3>📊 Rank</h3>
+
+                    <div id="rank" class="value">
+
+                        --
+
+                    </div>
+
+                </div>
+
+                <!-- Trace -->
+
+                <div class="result-card">
+
+                    <h3>📈 Trace</h3>
+
+                    <div id="trace" class="value">
+
+                        --
+
+                    </div>
+
+                </div>
+
+                <!-- ================= TRANSPOSE ================= -->
+
+                <div class="matrix-result">
+
+                    <h3>🔁 Transpose Matrix</h3>
+
+                    <div id="transposeMatrix" class="matrix-grid">
+
+                    </div>
+
+                </div>
+
+                <!-- ================= ADJOINT ================= -->
+
+                <div class="matrix-result">
+
+                    <h3>🧩 Adjoint Matrix</h3>
+
+                    <div id="adjointMatrix" class="matrix-grid">
+
+                    </div>
+
+                </div>
+
+                <!-- ================= INVERSE ================= -->
+
+                <div class="matrix-result">
+
+                    <h3>🔄 Inverse Matrix</h3>
+
+                    <div id="inverseMatrix" class="matrix-grid">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="matrixAL.js"></script>
+
+</body>
+
+</html>

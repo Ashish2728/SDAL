@@ -1,0 +1,568 @@
+/* ===========================
+   MATRIX CALCULATOR (IMPROVED)
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+.nav {
+    background-color: rgb(246, 244, 244);
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    position: relative;
+    
+}
+
+#logo {
+    height: 70px;
+    width: 210px;
+    box-shadow: 2px 3px 8px rgb(243, 154, 0);
+
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    margin-left: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: rgb(243, 154, 0);
+    /* font-weight: bold; */
+    text-decoration: underline;
+
+    transform: scale(1.15);
+
+}
+
+.search {
+    margin-left: auto;
+    flex: 1;
+    max-width: 400px;
+    min-width: 150px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.search:focus {
+    border: 2px solid rgb(243, 154, 0);
+    box-shadow: 0 0 8px rgba(243, 154, 0, 0.4);
+    transition: 0.4s;
+}
+
+.search:hover {
+    background-color: rgb(249, 231, 201);
+    transform: scale(1.10);
+
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 20px;
+}
+
+#fb,
+#ig,
+#li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#fb:hover,
+#ig:hover,
+#li:hover {
+    transform: scale(1.15);
+
+}
+
+
+.log {
+    margin-left: 20px;
+    width: 105px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(243, 154, 0);
+    cursor: pointer;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.log:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/* HAMBURGER */
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 1030px) {
+
+    .social {
+        display: none;
+    }
+
+    .menu {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 18px;
+    }
+
+    .search {
+        max-width: 250px;
+        min-width: 120px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+    #logo {
+        width: 140px;
+        height: auto;
+    }
+
+    .menu,
+    .social,
+    .nav>.log {
+        display: none;
+    }
+
+    .search {
+        flex: 1;
+        max-width: 200px;
+        min-width: 100px;
+        margin-left: auto;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .mobile-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        display: none;
+        flex-direction: column;
+        gap: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    #menu-toggle:checked~.mobile-menu {
+        display: flex;
+    }
+
+    .mobile-menu a {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+    }
+
+    .mobile-menu .log {
+        display: block;
+        width: 120px;
+        margin-left: 0;
+    }
+}
+
+
+body{
+    background:#f6f6f4;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+/* HEADING */
+
+.head{
+    text-align:center;
+    margin:35px 0;
+}
+
+.head h1{
+    font-size:42px;
+    text-decoration:underline rgb(243,154,0);
+    text-underline-offset:8px;
+}
+
+/* MAIN */
+
+.main-content{
+    width:90%;
+    max-width:1450px;
+    margin:40px auto;
+    display:flex;
+    gap:50px;
+    align-items:flex-start;
+}
+
+/* LEFT CARD */
+
+.data{
+    flex:1;
+    background:#fff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+.data h2{
+    color:rgb(243,154,0);
+    font-size:34px;
+    margin-bottom:18px;
+}
+
+.data h3{
+    margin:24px 0 12px;
+}
+
+.data p{
+    line-height:1.8;
+    color:#444;
+    font-size:17px;
+}
+
+.data ul{
+    padding-left:22px;
+}
+
+.data li{
+    margin-bottom:12px;
+}
+
+/* RIGHT CARD */
+
+.Mcalculator{
+    width:850px;
+    background:#fff;
+    border:2px solid #222;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+/* SWITCH */
+
+.switch{
+    display:flex;
+    height:60px;
+    border:2px solid #222;
+    border-radius:12px;
+    overflow:hidden;
+    background:#f3f3f3;
+    margin-bottom:35px;
+}
+
+.tab{
+    flex:1;
+    border:none;
+    background:transparent;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.tab+.tab{
+    border-left:2px solid rgb(243,154,0);
+}
+
+.tab:hover{
+    background:#ffe7bf;
+}
+
+.tab.active{
+    background:rgb(243,154,0);
+    color:#fff;
+}
+
+/* MATRIX SECTION */
+
+.matrix-section{
+    display:grid;
+    grid-template-columns:1fr 90px 1fr;
+    align-items:center;
+    column-gap:25px;
+}
+
+.matrix-card h3{
+    text-align:center;
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+/* ORDER */
+
+.order{
+    display:flex;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+.order div{
+    flex:1;
+}
+
+.order label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:bold;
+}
+
+.order select{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.order select:focus{
+    outline:none;
+    border-color:rgb(243,154,0);
+    box-shadow:0 0 6px rgba(243,154,0,.25);
+}
+
+/* BUTTONS */
+
+.generate,
+.calculate{
+    width:100%;
+    border:none;
+    border-radius:10px;
+    background:rgb(243,154,0);
+    color:#fff;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.generate{
+    padding:12px;
+    font-size:16px;
+    margin-bottom:18px;
+}
+
+.calculate{
+    padding:15px;
+    margin-top:25px;
+    font-size:18px;
+}
+
+.generate:hover,
+.calculate:hover{
+    background:#d88700;
+    transform:translateY(-2px);
+}
+
+/* OPERATOR */
+
+.operator{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.operator::before{
+    content:"";
+    position:absolute;
+    height:240px;
+    border-left:2px dashed rgba(243,154,0,.45);
+}
+
+.operator span{
+    width:72px;
+    height:72px;
+    border-radius:50%;
+    background:rgb(243,154,0);
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    font-weight:bold;
+    border:6px solid #fff;
+    box-shadow:0 10px 25px rgba(243,154,0,.35);
+    position:relative;
+    z-index:2;
+}
+
+/* GRID */
+
+.matrix-grid{
+    display:grid;
+    justify-content:center;
+    gap:8px;
+    min-height:150px;
+}
+
+.matrix-grid input{
+    width:48px;
+    height:48px;
+    border:1px solid #bbb;
+    border-radius:8px;
+    text-align:center;
+    font-size:16px;
+    transition:.3s;
+}
+
+.matrix-grid input:focus{
+    outline:none;
+    border:2px solid rgb(243,154,0);
+    box-shadow:0 0 8px rgba(243,154,0,.25);
+}
+
+/* NOTE */
+
+.note-box{
+    margin-top:30px;
+    padding:18px;
+    background:#fff8ec;
+    border-left:5px solid rgb(243,154,0);
+    border-radius:10px;
+}
+
+.note-box h4{
+    color:rgb(243,154,0);
+    margin-bottom:10px;
+}
+
+.note-box p{
+    line-height:1.7;
+    color:#444;
+    margin-bottom:10px;
+}
+
+.note-box a{
+    text-decoration:none;
+    color:rgb(243,154,0);
+    font-weight:bold;
+}
+
+.note-box a:hover{
+    text-decoration:underline;
+}
+
+/* RESULT */
+
+.result-box{
+    margin-top:30px;
+    border:2px solid rgb(243,154,0);
+    border-radius:12px;
+    background:#fff8ec;
+    padding:20px;
+}
+
+.result-box h3{
+    text-align:center;
+    color:rgb(243,154,0);
+    margin-bottom:18px;
+}
+
+#inverseLink{
+    display:none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+    .main-content{
+        flex-direction:column;
+    }
+
+    .data,
+    .Mcalculator{
+        width:100%;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .matrix-section{
+        grid-template-columns:1fr;
+        row-gap:20px;
+    }
+
+    .operator::before{
+        display:none;
+    }
+
+    .operator span{
+        width:60px;
+        height:60px;
+        font-size:34px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .head h1{
+        font-size:30px;
+    }
+
+    .tab{
+        font-size:15px;
+    }
+
+    .matrix-grid input{
+        width:40px;
+        height:40px;
+        font-size:14px;
+    }
+
+}

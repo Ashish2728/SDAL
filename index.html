@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matrix Multiplication & Division Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <div class="nav">
+
+        <img id="logo" src="logo.png" alt="Logo">
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Help</a>
+        </div>
+
+        <input type="text" placeholder="Search..." class="search">
+
+        <div class="social">
+            <img src="fb1.svg" style="height:28px;" width="40">
+            <img src="ig.svg" style="height:28px;" width="40">
+            <img src="li.svg" style="height:24px;" width="40">
+        </div>
+
+        <button class="log">Login</button>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            ☰
+        </label>
+
+        <div class="mobile-menu">
+
+            <a href="index.html">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Help</a>
+
+            <button class="log">Login</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= HEADING ================= -->
+
+    <div class="head">
+
+        <h1>Matrix Multiplication & Division Calculator</h1>
+
+    </div>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <div class="main-content">
+
+        <!-- ================= LEFT CARD ================= -->
+
+        <div class="data">
+
+            <h2>Matrix Multiplication & Division</h2>
+
+            <p>
+
+                The Matrix Multiplication and Division Calculator performs
+                matrix multiplication and division quickly and accurately.
+                For division, enter the inverse matrix (B⁻¹). If you don't
+                know the inverse matrix, use our Matrix Inverse Calculator
+                available on the website.
+
+            </p>
+
+            <h3>Features</h3>
+
+            <ul>
+
+                <li>✖ Matrix Multiplication</li>
+                <li>➗ Matrix Division</li>
+                <li>📐 Independent Matrix Dimensions</li>
+                <li>🔢 Dynamic Matrix Generation</li>
+                <li>✅ Automatic Validation</li>
+                <li>⚡ Instant Results</li>
+                <li>📱 Fully Responsive Design</li>
+
+            </ul>
+
+        </div>
+
+        <!-- ================= RIGHT CARD ================= -->
+
+        <div class="Mcalculator">
+
+            <!-- SWITCH -->
+
+            <div class="switch">
+
+                <button class="tab active" id="multiplyBtn">
+
+                    Multiplication
+
+                </button>
+
+                <button class="tab" id="divisionBtn">
+
+                    Division
+
+                </button>
+
+            </div>
+
+            <!-- MATRIX SECTION -->
+
+            <div class="matrix-section">
+
+                <!-- MATRIX A -->
+
+                <div class="matrix-card">
+
+                    <h3>Matrix A</h3>
+
+                    <div class="order">
+
+                        <div>
+
+                            <label>Rows</label>
+
+                            <select id="rowsA">
+
+                                <option>1</option>
+                                <option>2</option>
+                                <option selected>3</option>
+                                <option>4</option>
+                                <option>5</option>
+
+                            </select>
+
+                        </div>
+
+                        <div>
+
+                            <label>Columns</label>
+
+                            <select id="colsA">
+
+                                <option>1</option>
+                                <option>2</option>
+                                <option selected>3</option>
+                                <option>4</option>
+                                <option>5</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <button class="generate" id="generateA">
+
+                        Generate
+
+                    </button>
+
+                    <div id="matrixA" class="matrix-grid">
+
+                    </div>
+
+                </div>
+
+
+                                <!-- ================= OPERATOR ================= -->
+
+                <div class="operator">
+
+                    <span id="symbol">×</span>
+
+                </div>
+
+                <!-- ================= MATRIX B ================= -->
+
+                <div class="matrix-card">
+
+                    <h3 id="matrixBTitle">Matrix B</h3>
+
+                    <div class="order">
+
+                        <div>
+
+                            <label>Rows</label>
+
+                            <select id="rowsB">
+
+                                <option>1</option>
+                                <option>2</option>
+                                <option selected>3</option>
+                                <option>4</option>
+                                <option>5</option>
+
+                            </select>
+
+                        </div>
+
+                        <div>
+
+                            <label>Columns</label>
+
+                            <select id="colsB">
+
+                                <option>1</option>
+                                <option>2</option>
+                                <option selected>3</option>
+                                <option>4</option>
+                                <option>5</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <button class="generate" id="generateB">
+
+                        Generate
+
+                    </button>
+
+                    <div id="matrixB" class="matrix-grid">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ================= NOTE BOX ================= -->
+
+            <div class="note-box" id="noteBox">
+
+                <h4 id="noteHeading">
+
+                    📘 Multiplication Rule
+
+                </h4>
+
+                <p id="noteText">
+
+                    Matrix multiplication is possible only when the
+                    <strong>number of columns of Matrix A</strong>
+                    equals the
+                    <strong>number of rows of Matrix B</strong>.
+
+                </p>
+
+                <a href="matrixAL.html" id="inverseLink">
+
+                    🔗 Open Matrix Inverse Calculator
+
+                </a>
+
+            </div>
+
+            <!-- ================= CALCULATE ================= -->
+
+            <button class="calculate" id="calculate">
+
+                Calculate
+
+            </button>
+
+            <!-- ================= RESULT ================= -->
+
+            <div class="result-box">
+
+                <h3>Result Matrix</h3>
+
+                <div id="resultMatrix" class="matrix-grid">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="matrixSD.js"></script>
+
+</body>
+
+</html>
